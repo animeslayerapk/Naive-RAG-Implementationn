@@ -28,5 +28,5 @@ This project implements a basic Retrieval-Augmented Generation (RAG) system usin
 Renewable Energy Knowledge Base PDF.
 
 ## Author
-MSDS Student
+MSDS26018 Student
 
